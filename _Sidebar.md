@@ -1,10 +1,10 @@
-[2021年一月新番](https://github.com/jumploop/animation_information/wiki/2021年一月新番)
+* [2021年一月新番](https://github.com/jumploop/animation_information/wiki/2021年一月新番)
 
-[2020年十月新番](https://github.com/jumploop/animation_information/wiki/2021年一月新番)
+* [2020年十月新番](https://github.com/jumploop/animation_information/wiki/2020年十月新番)
 
-[2020年七月新番](https://github.com/jumploop/animation_information/wiki/2021年一月新番)
+* [2020年七月新番](https://github.com/jumploop/animation_information/wiki/2020年七月新番)
 
-[2020年四月新番](https://github.com/jumploop/animation_information/wiki/2021年一月新番)
+* [2020年四月新番](https://github.com/jumploop/animation_information/wiki/2020年四月新番)
 
-[2020年一月新番](https://github.com/jumploop/animation_information/wiki/2021年一月新番)
+* [2020年一月新番](https://github.com/jumploop/animation_information/wiki/2020年一月新番)
 
