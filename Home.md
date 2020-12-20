@@ -5,17 +5,17 @@
 
 ## 2021年新番列表
 
-- [一月新番](./history/2021年一月新番.md)
+- [一月新番](https://github.com/jumploop/animation_information/wiki/2021年一月新番)
   
 ## 2020年新番列表
 
-- [一月新番](./history/2020年一月新番.md)
+- [一月新番](https://github.com/jumploop/animation_information/wiki/2020年一月新番)
 
-- [四月新番](./history/2020年四月新番.md)
+- [四月新番](https://github.com/jumploop/animation_information/wiki/2020年四月新番)
 
-- [七月新番](./history/2020年七月新番.md)
+- [七月新番](https://github.com/jumploop/animation_information/wiki/2020年七月新番)
 
-- [十月新番](./history/2020年十月新番.md)
+- [十月新番](https://github.com/jumploop/animation_information/wiki/2020年十月新番)
 
 
 # 2021年一月新番
